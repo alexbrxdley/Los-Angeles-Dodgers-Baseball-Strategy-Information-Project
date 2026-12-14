@@ -1,0 +1,20 @@
+excel_row,game_date,result,column,old_value,new_value,reason
+78,2026-04-18,field_out,exit_velocity_mph,-12.5,,EV impossible
+78,2026-04-18,field_out,launch_angle_deg,30.76,,same reading as the bad EV
+162,2026-05-13,field_out,exit_velocity_mph,145.2,,EV impossible
+162,2026-05-13,field_out,launch_angle_deg,49.73,,same reading as the bad EV
+198,2026-05-24,field_out,exit_velocity_mph,168.4,,EV impossible
+198,2026-05-24,field_out,launch_angle_deg,-5.12,,same reading as the bad EV
+232,2026-06-05,field_out,exit_velocity_mph,152.8,,EV impossible
+232,2026-06-05,field_out,launch_angle_deg,-0.79,,same reading as the bad EV
+296,2026-07-02,home_run,exit_velocity_mph,42.6,,home run under 80 mph
+296,2026-07-02,home_run,launch_angle_deg,24.11,,same reading as the bad EV
+348,2026-07-16,field_out,exit_velocity_mph,201.0,,EV impossible
+348,2026-07-16,field_out,launch_angle_deg,35.82,,same reading as the bad EV
+369,2026-07-21,field_out,exit_velocity_mph,0.0,,EV impossible
+369,2026-07-21,field_out,launch_angle_deg,20.55,,same reading as the bad EV
+467,2026-08-21,home_run,exit_velocity_mph,58.4,,home run under 80 mph
+467,2026-08-21,home_run,launch_angle_deg,36.17,,same reading as the bad EV
+594,2026-10-06,field_out,opponent,Tokyo Yakult Swallows,Hiroshima Toyo Carp,NPB 2026 calendar
+595,2026-10-06,walk,opponent,Tokyo Yakult Swallows,Hiroshima Toyo Carp,NPB 2026 calendar
+596,2026-10-06,walk,opponent,Tokyo Yakult Swallows,Hiroshima Toyo Carp,NPB 2026 calendar

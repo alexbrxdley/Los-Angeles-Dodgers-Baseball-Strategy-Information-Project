@@ -1,0 +1,7 @@
+option,PA,HR,SLG,tracked,Hard-hit%,Barrel%,30+ deg%
+as delivered (keep bad values),601,33,0.543,370,0.527,0.149,0.327
+set bad values to missing (what I used),601,33,0.543,362,0.528,0.146,0.323
+convert 3 high values from km/h,601,33,0.543,365,0.526,0.145,0.323
+delete the 8 bad rows,593,31,0.536,362,0.528,0.146,0.323
+every EV 1 mph lower,601,33,0.543,362,0.5,0.133,0.323
+fill the 56 missing EV/LA from similar balls (avg of 200),601,33,0.543,418,0.532,0.146,0.313

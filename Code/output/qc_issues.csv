@@ -1,0 +1,94 @@
+excel_row,game_date,pa_id,check,severity,column,value,note
+300,2026-07-02,23738bf1-8e19-5d34-9594-dc032e3000dd,pa_id format different from rest of file,warning,pa_id,23738bf1-8e19-5d34-9594-dc032e3000dd,most ids are UUID v4
+414,2026-08-06,a044cf41-e3eb-5280-8f16-b8917619727f,pa_id format different from rest of file,warning,pa_id,a044cf41-e3eb-5280-8f16-b8917619727f,most ids are UUID v4
+594,2026-10-06,310f85be-3e58-50bb-9be4-d5785454643e,pa_id format different from rest of file,warning,pa_id,310f85be-3e58-50bb-9be4-d5785454643e,most ids are UUID v4
+595,2026-10-06,00ec8787-6e16-5698-88c4-21e8f4b5b4a7,pa_id format different from rest of file,warning,pa_id,00ec8787-6e16-5698-88c4-21e8f4b5b4a7,most ids are UUID v4
+596,2026-10-06,b66de69b-f380-58b3-ad99-6c4123d280bb,pa_id format different from rest of file,warning,pa_id,b66de69b-f380-58b3-ad99-6c4123d280bb,most ids are UUID v4
+162,2026-05-13,582bda52-9bd6-4648-8cd4-1fa2362afbac,exit velo impossible (too high),error,exit_velocity_mph,145.2,over 122 mph - maybe km/h? (divide by 1.609)
+198,2026-05-24,fff321c6-ab51-48fc-920c-b384e2279f3a,exit velo impossible (too high),error,exit_velocity_mph,168.4,over 122 mph - maybe km/h? (divide by 1.609)
+232,2026-06-05,cd6f0127-2396-409c-a86c-979ce924a318,exit velo impossible (too high),error,exit_velocity_mph,152.8,over 122 mph - maybe km/h? (divide by 1.609)
+348,2026-07-16,1f5b2bdb-e4cc-4bc6-9c9f-5f0950fa9e8f,exit velo impossible (too high),error,exit_velocity_mph,201.0,over 122 mph - maybe km/h? (divide by 1.609)
+78,2026-04-18,b3c84d76-39b2-4d6c-a072-e1e0f75d3fe7,exit velo impossible (zero/negative/too low),error,exit_velocity_mph,-12.5,under 15 mph - looks like a placeholder
+369,2026-07-21,5671f31d-530c-4792-b911-9051fd081ca2,exit velo impossible (zero/negative/too low),error,exit_velocity_mph,0.0,under 15 mph - looks like a placeholder
+296,2026-07-02,b2f1a332-a6ba-4970-9d6d-418bf1e6087b,home run too soft,error,exit_velocity_mph,42.6,HR under 80 mph
+467,2026-08-21,7336183d-5ddc-427a-96d1-0086173c2762,home run too soft,error,exit_velocity_mph,58.4,HR under 80 mph
+129,2026-05-04,2e6c7b80-1b87-49ce-9aac-174ccddb2933,ball in play has no EV/LA,info,exit_velocity_mph,,
+130,2026-05-04,58c86147-af16-4e72-a51c-d7752871fdb1,ball in play has no EV/LA,info,exit_velocity_mph,,
+133,2026-05-04,b5434a00-be0f-43b8-878e-f29c0a716421,ball in play has no EV/LA,info,exit_velocity_mph,,
+134,2026-05-05,fe20fa62-9e72-4374-b667-255e4ab4be13,ball in play has no EV/LA,info,exit_velocity_mph,,
+136,2026-05-05,3ffb937f-df57-47ba-98d0-d33ca1afc4e6,ball in play has no EV/LA,info,exit_velocity_mph,,
+137,2026-05-05,32a7dd40-7294-40c3-a4b7-181f30e41264,ball in play has no EV/LA,info,exit_velocity_mph,,
+138,2026-05-06,e737cfa0-4227-4fb8-9e9c-58aace8d92b3,ball in play has no EV/LA,info,exit_velocity_mph,,
+140,2026-05-06,4d8a5a46-93e0-4878-8e8a-a21d0ddb514d,ball in play has no EV/LA,info,exit_velocity_mph,,
+141,2026-05-06,6458ad69-cafd-466c-be90-c2c04b42548a,ball in play has no EV/LA,info,exit_velocity_mph,,
+142,2026-05-08,cb3b0e04-6484-4068-8d7d-3a195255f9df,ball in play has no EV/LA,info,exit_velocity_mph,,
+144,2026-05-08,da5113d6-11e2-4f7e-832e-d64358eec2a6,ball in play has no EV/LA,info,exit_velocity_mph,,
+176,2026-05-19,28be92b9-e714-42b5-8bcf-f2dcda078c98,ball in play has no EV/LA,info,exit_velocity_mph,,
+177,2026-05-19,47dc5e52-0aca-4f82-b031-ec3d70732e3c,ball in play has no EV/LA,info,exit_velocity_mph,,
+179,2026-05-19,f211a79e-b080-4f19-9488-3981e7c41804,ball in play has no EV/LA,info,exit_velocity_mph,,
+266,2026-06-16,95229d77-9dcd-4eb4-96a2-5ee9ae97e309,ball in play has no EV/LA,info,exit_velocity_mph,,
+267,2026-06-16,eca183fa-2a26-4c18-93ef-a79a04357124,ball in play has no EV/LA,info,exit_velocity_mph,,
+268,2026-06-16,074d687c-5b95-4f97-97ac-609290ff8f9d,ball in play has no EV/LA,info,exit_velocity_mph,,
+269,2026-06-17,3a14495c-690a-4f99-a501-8c6ac5e7c9ef,ball in play has no EV/LA,info,exit_velocity_mph,,
+270,2026-06-17,5c6d6e63-e178-4a07-9915-e41d35830309,ball in play has no EV/LA,info,exit_velocity_mph,,
+271,2026-06-17,1802e432-cabb-4bfa-98b8-f437e372859e,ball in play has no EV/LA,info,exit_velocity_mph,,
+272,2026-06-17,e7b7ff38-e68e-4098-8821-1c24621c7898,ball in play has no EV/LA,info,exit_velocity_mph,,
+273,2026-06-17,83f0dbe9-d1e0-4688-a497-180b4eb10059,ball in play has no EV/LA,info,exit_velocity_mph,,
+526,2026-09-14,5dfb8963-163a-4dec-a533-0efa84d80c60,ball in play has no EV/LA,info,exit_velocity_mph,,
+528,2026-09-14,1e5740af-7efa-4838-b4f5-17b5256da700,ball in play has no EV/LA,info,exit_velocity_mph,,
+529,2026-09-14,6dfc06fc-2502-454f-b7e3-58833cd3e93e,ball in play has no EV/LA,info,exit_velocity_mph,,
+530,2026-09-15,9e008030-63ca-4fe9-9306-625cc6b9bbfc,ball in play has no EV/LA,info,exit_velocity_mph,,
+531,2026-09-15,7ae550a3-78c1-4269-adc2-f1cd2b18343c,ball in play has no EV/LA,info,exit_velocity_mph,,
+532,2026-09-15,598a3c12-020f-44b9-b9d4-336c552a93ef,ball in play has no EV/LA,info,exit_velocity_mph,,
+536,2026-09-17,4773f45c-0078-4865-94b3-295d08771cba,ball in play has no EV/LA,info,exit_velocity_mph,,
+537,2026-09-17,d2afee12-ca3f-4ecd-be39-dfe36952a612,ball in play has no EV/LA,info,exit_velocity_mph,,
+570,2026-09-25,805b2a47-af38-460b-85dc-44f41ce3ecff,ball in play has no EV/LA,info,exit_velocity_mph,,
+571,2026-09-25,c338d527-194f-45e6-b0af-afd4f5529df5,ball in play has no EV/LA,info,exit_velocity_mph,,
+572,2026-09-26,029bdbdb-53e7-4f25-8e3a-b65d858c4be1,ball in play has no EV/LA,info,exit_velocity_mph,,
+575,2026-09-26,3451a565-3bda-4c7f-b963-c58a3634cc0c,ball in play has no EV/LA,info,exit_velocity_mph,,
+578,2026-09-30,bc9bec30-373a-4fa7-ac88-214b879f1e02,ball in play has no EV/LA,info,exit_velocity_mph,,
+579,2026-09-30,8fc5cdfe-e76a-4731-ad09-8d48582bf4bd,ball in play has no EV/LA,info,exit_velocity_mph,,
+580,2026-09-30,5ab65c81-027d-4740-917b-3996e7e96104,ball in play has no EV/LA,info,exit_velocity_mph,,
+582,2026-10-01,dd76539e-9db6-4a5c-a75a-0883600c5c1b,ball in play has no EV/LA,info,exit_velocity_mph,,
+583,2026-10-01,5d3eb242-7008-42ba-9cdc-6830c933b4bf,ball in play has no EV/LA,info,exit_velocity_mph,,
+586,2026-10-03,c73786f4-35eb-40ca-a213-9f9d40cb9b36,ball in play has no EV/LA,info,exit_velocity_mph,,
+588,2026-10-03,ff51837c-6afc-40f2-b11a-f5ee022ea287,ball in play has no EV/LA,info,exit_velocity_mph,,
+589,2026-10-03,a83b4ac9-cf1b-42aa-9854-2d83058c2cf5,ball in play has no EV/LA,info,exit_velocity_mph,,
+591,2026-10-04,cb557089-007d-4f24-9c8b-75a4f016af19,ball in play has no EV/LA,info,exit_velocity_mph,,
+592,2026-10-04,6cdfe20d-2791-464f-a7dc-13edece8ab20,ball in play has no EV/LA,info,exit_velocity_mph,,
+593,2026-10-04,3eb9ed0c-2031-4b07-a0c5-1c220c7a99b0,ball in play has no EV/LA,info,exit_velocity_mph,,
+594,2026-10-06,310f85be-3e58-50bb-9be4-d5785454643e,ball in play has no EV/LA,info,exit_velocity_mph,,
+599,2026-10-07,8452eb29-d0d0-4d66-9cf0-9d2b9d12cf2f,ball in play has no EV/LA,info,exit_velocity_mph,,
+601,2026-10-08,1b0c6c8a-6bb0-4601-99d5-86d12b8f933c,ball in play has no EV/LA,info,exit_velocity_mph,,
+74,2026-04-17,a770f449-00ad-4c0c-80bd-23b0ce24c632,ground ball label but high launch angle,warning,launch_angle_deg,40.73,
+174,2026-05-17,70627c6e-9c0e-416d-b5ac-373e4131e1ca,ground ball label but high launch angle,warning,launch_angle_deg,52.9,
+439,2026-08-13,a9384114-e47f-4b6b-ae7a-554577ef6f2e,ground ball label but high launch angle,warning,launch_angle_deg,46.09,
+473,2026-08-23,bf5423e3-75d7-444a-b6b3-e25a426c65fe,ground ball label but high launch angle,warning,launch_angle_deg,54.92,
+504,2026-09-03,6b9d7865-304d-4aaa-a136-be1efc80ec4d,ground ball label but high launch angle,warning,launch_angle_deg,26.28,
+521,2026-09-13,58e6bb04-84a2-4ece-b643-e9b62780fa0c,ground ball label but high launch angle,warning,launch_angle_deg,37.08,
+176,2026-05-19,,no tracking for whole game,info,game_id,1325212,"3 balls in play, none tracked"
+138,2026-05-06,,no tracking for whole game,info,game_id,1325540,"3 balls in play, none tracked"
+129,2026-05-04,,no tracking for whole game,info,game_id,1325624,"3 balls in play, none tracked"
+142,2026-05-08,,no tracking for whole game,info,game_id,1325865,"2 balls in play, none tracked"
+134,2026-05-05,,no tracking for whole game,info,game_id,1362593,"3 balls in play, none tracked"
+265,2026-06-16,,no tracking for whole game,info,game_id,1386499,"3 balls in play, none tracked"
+269,2026-06-17,,no tracking for whole game,info,game_id,1386639,"5 balls in play, none tracked"
+526,2026-09-14,,no tracking for whole game,info,game_id,1431842,"3 balls in play, none tracked"
+530,2026-09-15,,no tracking for whole game,info,game_id,1431904,"3 balls in play, none tracked"
+535,2026-09-17,,no tracking for whole game,info,game_id,1432082,"2 balls in play, none tracked"
+568,2026-09-25,,no tracking for whole game,info,game_id,1433181,"2 balls in play, none tracked"
+572,2026-09-26,,no tracking for whole game,info,game_id,1433491,"2 balls in play, none tracked"
+577,2026-09-30,,no tracking for whole game,info,game_id,1433803,"3 balls in play, none tracked"
+581,2026-10-01,,no tracking for whole game,info,game_id,1433979,"2 balls in play, none tracked"
+586,2026-10-03,,no tracking for whole game,info,game_id,1434317,"3 balls in play, none tracked"
+590,2026-10-04,,no tracking for whole game,info,game_id,1434335,"3 balls in play, none tracked"
+594,2026-10-06,,no tracking for whole game,info,game_id,1434419,"1 balls in play, none tracked"
+597,2026-10-07,,no tracking for whole game,info,game_id,1434451,"1 balls in play, none tracked"
+601,2026-10-08,,no tracking for whole game,info,game_id,1434723,"1 balls in play, none tracked"
+594,2026-10-06,310f85be-3e58-50bb-9be4-d5785454643e,opponent doesn't match NPB schedule,error,opponent,Tokyo Yakult Swallows,schedule says Hiroshima Toyo Carp
+595,2026-10-06,00ec8787-6e16-5698-88c4-21e8f4b5b4a7,opponent doesn't match NPB schedule,error,opponent,Tokyo Yakult Swallows,schedule says Hiroshima Toyo Carp
+596,2026-10-06,b66de69b-f380-58b3-ad99-6c4123d280bb,opponent doesn't match NPB schedule,error,opponent,Tokyo Yakult Swallows,schedule says Hiroshima Toyo Carp
+,2026-04-11,,scheduled game missing from file,error,,Chunichi Dragons,whole game not in file
+,2026-06-28,,scheduled game missing from file,error,,Hiroshima Toyo Carp,whole game not in file
+,2026-08-27,,scheduled game missing from file,error,,Chunichi Dragons,whole game not in file
+,2026-08-30,,scheduled game missing from file,error,,Yomiuri Giants,whole game not in file

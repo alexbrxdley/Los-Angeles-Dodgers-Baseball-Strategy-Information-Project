@@ -1,0 +1,33 @@
+HOW TO RUN
+
+1. Install the packages:
+       pip install pandas numpy matplotlib openpyxl
+
+2. Run the analysis from the Code folder:
+       cd Code
+       python morishita_analysis.py
+
+   Takes a few seconds. It prints the QC summary, the statline vs. NPB, the
+   cleaning options and the MLB comparison, and saves everything to Code/output/:
+       qc_issues.csv          every problem the checks found (with Excel row numbers)
+       changes_made.csv       every cell I changed, with the old and new value
+       statline_vs_npb.csv    file statline vs. NPB official line
+       cleaning_options.csv   results under each way of handling the bad data
+                              (incl. filling the missing EV/LA from similar balls)
+       tracked_vs_untracked.csv  are the balls with no EV/LA different from the rest?
+       batted_ball_vs_mlb.csv Morishita vs. 2026 MLB averages (with 95% ranges)
+       fig1_rates_vs_mlb.png, fig2_ev_vs_la.png   the two charts on their own
+       fig3_report_figure.png both charts side by side (Figure 1 in the report)
+
+3. To check a new data file with the QC tool:
+       python qc_checks.py new_file.xlsx
+       python qc_checks.py new_file.xlsx hanshin_2026_schedule.csv   (also checks dates/opponents)
+   This writes qc_issues.csv to the folder you run it from. It exits with code 1 if
+   any check finds an error, so it can stop an automated load.
+
+Files in Code/:
+   morishita_analysis.py       main script (Q1-Q3)
+   qc_checks.py                reusable quality checks (Q2)
+   Morishita_2026_PA_Data.xlsx the data as provided (not edited)
+   hanshin_2026_schedule.csv   Hanshin's 2026 games, from NPB's monthly calendars
+                               (npb.jp/bis/eng/2026/calendar/)
